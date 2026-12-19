@@ -1,0 +1,13 @@
+{
+  "name": "favcircles",
+  "version": "1.0.0",
+  "description": "FavCircles: save favorite places into circles, see what friends recommend, and manage your store, from Gemini CLI.",
+  "mcpServers": {
+    "favcircles": {
+      "type": "http",
+      "url": "https://mcp.favcircles.com/mcp",
+      "timeout": 60000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
